@@ -1,0 +1,32 @@
+{
+  "name": "ascension",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@netlify/database": "^2.0.4",
+    "@netlify/identity": "^2.0.1",
+    "@netlify/server": "^0.1.6",
+    "chart.js": "^4.4.7",
+    "drizzle-orm": "^1.0.0-beta.22",
+    "html5-qrcode": "^2.3.8",
+    "lucide-react": "^1.88.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^6.1.2",
+    "@vitejs/plugin-react": "^4.7.0",
+    "autoprefixer": "^10.7.1",
+    "drizzle-kit": "^1.0.0-beta.22",
+    "postcss": "^8.5.34",
+    "tailwindcss": "3.4",
+    "vite": "^6.4.6",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}

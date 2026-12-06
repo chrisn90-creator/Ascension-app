@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Forms</title><meta name="robots" content="noindex"></head>
+<body>
+<!-- Static copy of the in-app contact form so Netlify Forms can detect it at deploy time. -->
+<form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="contact">
+  <input name="bot-field">
+  <input type="text" name="name">
+  <input type="email" name="email">
+  <select name="topic"><option>Question</option><option>Bug report</option><option>Feature idea</option><option>Account or data</option><option>Privacy request</option></select>
+  <textarea name="message"></textarea>
+  <input type="hidden" name="app_version">
+  <input type="hidden" name="subject" value="Ascension support: %{submissionId}">
+</form>
+</body></html>
