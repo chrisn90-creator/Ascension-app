@@ -34,6 +34,4 @@ Early beta. The interface has been tested and improved. See the Releases page fo
 
 Found a bug or have an idea? Open an issue on this repo.
 
-## License
 
-See the [LICENSE](LICENSE) file.
