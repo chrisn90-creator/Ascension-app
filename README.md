@@ -4,7 +4,7 @@ Free, open-source personal fitness tracker: calories, macros, micronutrients, wo
 
 ## Try it
 
-**Live app:** [https://get-ascension.netlify.app](https://get-ascension.netlify.app)
+**Live app:** https://get-ascension.netlify.app 
 
 Open the link in your browser. It works on phone and computer. On a phone, tap Share, then "Add to Home Screen" to use it like an app.
 
@@ -34,4 +34,6 @@ Early beta. The interface has been tested and improved. See the Releases page fo
 
 Found a bug or have an idea? Open an issue on this repo.
 
-Released under the MIT License.
+## License
+
+Released under the [MIT License](LICENSE). 
